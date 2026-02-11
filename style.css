@@ -1,0 +1,137 @@
+/* style.css */
+
+/* 1. Reset dan Gaya Dasar */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e9ecef;
+  color: #343a40;
+}
+
+/* 2. Gaya HEADER / NAVBAR */
+#main-header {
+  background-color: #343a40;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.6em;
+  font-weight: 700;
+}
+
+/* Menu Desktop */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  margin-left: 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #495057;
+}
+
+#menu-toggle {
+  /* Tombol Hamburger disembunyikan di desktop */
+  display: none;
+}
+
+/* 3. Gaya KONTEN UTAMA */
+main {
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.content-section {
+  background-color: white;
+  padding: 40px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.content-section h2 {
+  color: #007bff;
+  border-bottom: 3px solid #007bff;
+  padding-bottom: 10px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* 4. Gaya Footer */
+footer {
+  background-color: #212529;
+  color: #adb5bd;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* 5. Gaya Khusus: Tugas */
+.task-card {
+  border: 1px solid #ced4da;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: #f8f9fa;
+}
+
+/* 6. Media Queries untuk Responsif (Mobile) */
+@media (max-width: 768px) {
+  #menu-toggle {
+    display: block; /* Tampilkan tombol hamburger */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  nav ul {
+    display: none; /* Sembunyikan menu di mobile */
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    background-color: #343a40;
+    position: absolute;
+    top: 60px; /* Di bawah header */
+    left: 0;
+  }
+
+  /* Menu yang muncul saat JS diaktifkan */
+  nav.active ul {
+    display: flex;
+  }
+
+  nav ul li {
+    margin: 0;
+    border-top: 1px solid #495057;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 15px;
+    margin-left: 0;
+  }
+
+  #main-header {
+    flex-wrap: wrap; /* Izinkan elemen membungkus */
+  }
+}
